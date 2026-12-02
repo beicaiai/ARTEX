@@ -1,0 +1,59 @@
+﻿# ─────────────────────────────────────────────────────────────
+#  运行时产物 / 可再生件 —— 一律不入库
+# ─────────────────────────────────────────────────────────────
+
+# 数据库与运行时数据（历史会话、任务记录、上传件、抓包）
+bin/data/
+pgdata/
+data/
+logs/
+*.log
+
+# 便携运行时（体积大、平台绑定、可重新下载）
+pgsql/
+toolchain/
+gopath/
+node_modules/
+.next/
+out/
+!app/screenshots/
+!app/screenshots/**
+# MCP / 浏览器缓存
+bin/.playwright-mcp/
+.playwright-mcp/
+downloads/
+
+# 本地实例凭证 —— 每个部署自行生成
+bin/jwt.key
+bin/config.json
+
+# 临时与暂存
+_stage/
+_work/
+*.tmp
+*.bak
+*.pre-*
+*.orig
+*.new
+
+# ─────────────────────────────────────────────────────────────
+#  系统与编辑器
+# ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# ─────────────────────────────────────────────────────────────
+#  Go / Node 构建缓存
+# ─────────────────────────────────────────────────────────────
+*.test
+*.out
+tsconfig.tsbuildinfo
+
+app/server/webui/dist/__next*
+app/server/webui/dist/system/logs/
+!app/web/src/app/(main)/system/logs/page.tsx

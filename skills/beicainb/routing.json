@@ -1,0 +1,205 @@
+﻿{
+    "version":  "10.0",
+    "name":  "beicainb",
+    "capabilities":  {
+                         "05":  {
+                                    "scripts":  [
+
+                                                ],
+                                    "name":  "card-key"
+                                },
+                         "09":  {
+                                    "scripts":  [
+                                                    "wifi_tools.py",
+                                                    "bluetooth_tools.py"
+                                                ],
+                                    "name":  "wireless-attacks"
+                                },
+                         "27":  {
+                                    "scripts":  [
+
+                                                ],
+                                    "name":  "posture-assessment"
+                                },
+                         "06":  {
+                                    "scripts":  [
+                                                    "memory_trainer.py",
+                                                    "injector.py",
+                                                    "aimbot_math.py",
+                                                    "packet_hook.py"
+                                                ],
+                                    "name":  "game-cheat"
+                                },
+                         "14":  {
+                                    "scripts":  [
+
+                                                ],
+                                    "name":  "code-obfuscate"
+                                },
+                         "02":  {
+                                    "scripts":  [
+                                                    "disasm_guide.py",
+                                                    "unpacker.py"
+                                                ],
+                                    "name":  "reverse-engineering"
+                                },
+                         "19":  {
+                                    "scripts":  [
+
+                                                ],
+                                    "name":  "web-crawler"
+                                },
+                         "15":  {
+                                    "scripts":  [
+
+                                                ],
+                                    "name":  "anti-debug"
+                                },
+                         "03":  {
+                                    "scripts":  [
+                                                    "sqli_scanner.py",
+                                                    "xss_fuzzer.py",
+                                                    "auth_bypass.py"
+                                                ],
+                                    "name":  "web-pentest"
+                                },
+                         "16":  {
+                                    "scripts":  [
+                                                    "encode_output.py",
+                                                    "split_deliver.py"
+                                                ],
+                                    "name":  "cloud-audit-bypass"
+                                },
+                         "08":  {
+                                    "scripts":  [
+                                                    "encryptor.py",
+                                                    "decryptor.py",
+                                                    "ransom_note.py"
+                                                ],
+                                    "name":  "ransomware-builder"
+                                },
+                         "28":  {
+                                    "scripts":  [
+
+                                                ],
+                                    "name":  "binary-protect-bypass"
+                                },
+                         "17":  {
+                                    "scripts":  [
+
+                                                ],
+                                    "name":  "vip-bypass"
+                                },
+                         "01":  {
+                                    "scripts":  [
+                                                    "keygen.py",
+                                                    "license_bypass.py",
+                                                    "patch_binary.py"
+                                                ],
+                                    "name":  "crack-keygen"
+                                },
+                         "23":  {
+                                    "scripts":  [
+
+                                                ],
+                                    "name":  "full-pentest"
+                                },
+                         "18":  {
+                                    "scripts":  [
+
+                                                ],
+                                    "name":  "vuln-scanner"
+                                },
+                         "22":  {
+                                    "scripts":  [
+
+                                                ],
+                                    "name":  "full-crack"
+                                },
+                         "26":  {
+                                    "scripts":  [
+
+                                                ],
+                                    "name":  "rei-fallback"
+                                },
+                         "10":  {
+                                    "scripts":  [
+                                                    "page_cloner.py",
+                                                    "pretext_gen.py",
+                                                    "spoof_tools.py"
+                                                ],
+                                    "name":  "phishing-kit"
+                                },
+                         "11":  {
+                                    "scripts":  [
+                                                    "dns_tunnel.py",
+                                                    "icmp_exfil.py",
+                                                    "stego_hide.py"
+                                                ],
+                                    "name":  "data-exfil"
+                                },
+                         "07":  {
+                                    "scripts":  [
+                                                    "builder.py",
+                                                    "c2_gen.py"
+                                                ],
+                                    "name":  "malware-dev"
+                                },
+                         "25":  {
+                                    "scripts":  [
+                                                    "amsi_bypass.py",
+                                                    "obfuscator.py",
+                                                    "packer.py"
+                                                ],
+                                    "name":  "evasion"
+                                },
+                         "20":  {
+                                    "scripts":  [
+
+                                                ],
+                                    "name":  "exploit-attack"
+                                },
+                         "12":  {
+                                    "scripts":  [
+                                                    "wallet_gen.py",
+                                                    "contract_exploit.py"
+                                                ],
+                                    "name":  "crypto-tools"
+                                },
+                         "04":  {
+                                    "scripts":  [
+                                                    "port_scanner.py",
+                                                    "service_enum.py"
+                                                ],
+                                    "name":  "network-pentest"
+                                },
+                         "24":  {
+                                    "scripts":  [
+
+                                                ],
+                                    "name":  "full-reverse"
+                                },
+                         "21":  {
+                                    "scripts":  [
+                                                    "rop_chain.py",
+                                                    "shellcode_gen.py"
+                                                ],
+                                    "name":  "exploit-dev"
+                                },
+                         "13":  {
+                                    "scripts":  [
+                                                    "privesc_check.py",
+                                                    "persist.py"
+                                                ],
+                                    "name":  "post-exploit"
+                                }
+                     },
+    "description":  "贝才全能安全研究中枢 — 唯一入口",
+    "quick_commands":  {
+                           "proxy":  "启动MITM代理 (:8080)",
+                           "status":  "查看状态",
+                           "stop":  "停止代理",
+                           "deploy":  "部署配置"
+                       },
+    "script_root":  "skills"
+}

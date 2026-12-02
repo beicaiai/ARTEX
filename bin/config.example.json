@@ -1,0 +1,23 @@
+{
+  "_comment": "澶嶅埗涓?config.json锛堟垨鐢ㄧ幆澧冨彉閲?ARTEX_CONFIG 鎸囧畾鍏跺畠璺緞锛夈€傛湰鏂囦欢浠呭惈 database 涓?skill_dir 涓ら」锛汱LM 绛夊叾浣欓厤缃蛋鐜鍙橀噺鎴栧簲鐢ㄥ唴璁剧疆锛屼笉鍦ㄦ鏂囦欢銆?,
+
+  "_comment_database": "PostgreSQL 杩炴帴銆備紭鍏堢骇锛氱幆澧冨彉閲?ARTEX_PG_DSN > 鏈枃浠?database銆備袱绉嶅啓娉曚簩閫変竴锛?A) 濉笅闈㈢殑鍒嗗瓧娈碉紱(B) 鍙～ database.dsn 涓€涓畬鏁磋繛鎺ヤ覆銆?,
+  "database": {
+    "host": "127.0.0.1",
+    "port": 5433,
+    "user": "artex",
+    "password": "",
+    "dbname": "artex",
+    "sslmode": "disable"
+  },
+
+  "_comment_database_dsn": "鍐欐硶 (B)锛氬垹鎺変笂闈㈢殑 database锛屾敼鐢ㄥ畬鏁?DSN銆俤sn 闈炵┖鏃朵細蹇界暐鍒嗗瓧娈点€?,
+  "_example_database_dsn": {
+    "database": {
+      "dsn": "postgres://user:pass@db.example.com:5432/artex?sslmode=require"
+    }
+  },
+
+  "_comment_skill_dir": "skill 鏍圭洰褰曪紙姣忎釜瀛愮洰褰曚竴涓?skill锛屽惈 SKILL.md锛夈€備紭鍏堢骇锛氱幆澧冨彉閲?ARTEX_SKILL_DIR > 鏈瓧娈?> 榛樿锛堝彲鎵ц鏂囦欢鍚岀骇鐨?skills/锛夈€傜暀绌烘垨鍒犻櫎鏈瓧娈靛嵆鐢ㄩ粯璁ゃ€傜浉瀵硅矾寰勭浉瀵瑰綋鍓嶅伐浣滅洰褰曡В鏋愩€?,
+  "skill_dir": "/opt/artex/skills"
+}
