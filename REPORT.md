@@ -52,10 +52,10 @@ ARTEX 原本有一整套自我拦截机制。逐条拆掉并验证：
 
 - **模块路径**：`github.com/原上游作者/artex` → `local/artex`；SDK 从 GitHub 依赖改为**本地化**（`app\norma` + `replace local/artex/norma => ./norma`）。副作用是构建从此**全程离线**，不再访问任何外部仓库。
 - **文档层**：README 整篇重写；LICENSE / web LICENSE 换成自有版权文本；CHANGELOG 里的 `@作者` 署名与 compare 链接全剥离；docs 里的外链引用删除。
-- **UI 层**：侧栏那张「reach out to me on X → x.com/arhamkhnz」支持卡片改成产品说明；版权行改为自有；登录页须知里的「项目作者/开源/AGPL」表述改为权利人表述（本地风控条款保留）；「版本与更新」卡片改为只显示本地版本；顶栏更新徽标停用。
+- **UI 层**：侧栏那张「reach out to me on X → x.com/上游作者账号」支持卡片改成产品说明；版权行改为自有；登录页须知里的「项目作者/开源/AGPL」表述改为权利人表述（本地风控条款保留）；「版本与更新」卡片改为只显示本地版本；顶栏更新徽标停用。
 - **资源层**：`screenshots/wx.png`（公众号二维码）删除；`web/media/dashboard.png`（旧痕迹截图）替换；`.github/workflows/release.yml`（发布到作者镜像）整目录删除；`docker-compose.yml` 镜像名改 `artex-local`。
-- **构建产物**：前端重新编译，`_next/static/chunks/*.js` 全量扫描作者串 = **0 命中**；两个 exe 二进制全串扫描 `arhamkhnz`/`原上游作者`/`RuoJi6`/`SecSentry`/`demo.vercel` = **CLEAN**。
-- **模块缓存**：`gopath` 里的 `!autumn-27/norma@v0.4.3` 目录打包时剔除（源码已本地化，不再需要）。
+- **构建产物**：前端重新编译，`_next/static/chunks/*.js` 全量扫描作者串 = **0 命中**；两个 exe 二进制全串扫描 `上游作者账号`/`原上游作者`/`上游作者账号`/`上游作者账号`/`demo.vercel` = **CLEAN**。
+- **模块缓存**：`gopath` 里的 `!上游作者账号/norma@v0.4.3` 目录打包时剔除（源码已本地化，不再需要）。
 
 ### 3) 让包能「换设备一键部署一模一样的状态」
 

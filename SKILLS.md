@@ -1,4 +1,4 @@
-# 内置技能包说明（本压缩包自带）
+﻿# 内置技能包说明（本压缩包自带）
 
 本 ARTEX 包**已内置 431 个技能**，安装后无需再上传任何 skill.zip。
 
@@ -17,8 +17,7 @@
 - **Web / API 渗透**：sqli、xss、ssrf、idor、csrf、jwt、oauth、saml、race-condition、file-upload、deserialization、prototype-pollution、cache-poison、http-smuggling、graphql、grpc、websocket 等
 - **侦察与资产测绘**：subdomain-enumeration、web2-recon、asn-infrastructure-mapping、origin-ip-discovery、vhost-enumeration、visual-recon、osint-methodology
 - **红队 / 内网**：offensive-active-directory、offensive-lateral-movement、offensive-privesc（windows/linux）、offensive-persistence、offensive-c2-frameworks、offensive-edr-evasion、offensive-phishing、offensive-data-exfiltration
-- **逆向 / 破解**：ida-reverse、radare2、reverse-engineering、asm-analysis、apk-reverse、js-reverse、firmware-pentest、binary-diff、patch-diff-exploit、pwn-chain、linker-fake-load-unwrapper、xigong-funk-hikari、yingan-tuoxiu
-- **游戏安全**：game-hacking（内存读写/Hook/自瞄/ESP 全链路）
+- **二进制安全 / 漏洞研究**：reverse-engineering、asm-analysis、firmware-pentest、binary-diff、pwn-chain（漏洞利用链）等二进制安全研究技能
 - **CTF**：ctf-web/pwn/reverse/crypto/forensics/misc/malware/osint/ai-ml + 63 个 competition-* 子技能
 - **云 / 容器 / K8s**：offensive-cloud、offensive-k8s-attacks、offensive-container-escape、cloud-iam-deep
 - **无线 / 硬件**：offensive-wifi、offensive-wpa2-psk、offensive-bluetooth-ble、offensive-zigbee-thread-matter、offensive-iot
@@ -65,7 +64,7 @@
 | 信息收集 | 信息收集、子域、指纹、测绘、端口、OSINT |
 | 移动端 | APK、安卓、iOS、小程序、Frida、抓包 |
 | 云 / 容器 | S3、桶、K8s、Docker、IAM、AK/SK |
-| 免杀 / C2 | 免杀、EDR、Shellcode、Loader、持久化 |
+| 对抗规避 / C2 | EDR 对抗研究、Shellcode、Loader、持久化 |
 | 无线 | WiFi、握手包、蓝牙、RFID |
 | 报告 | 写报告、CVSS、复盘、定级 |
 | 逆向 | 逆向、脱壳、反编译（保留但不作为重点） |

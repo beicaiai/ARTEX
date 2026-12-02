@@ -178,7 +178,7 @@ name only (truncated): 0
 missing from listing: 0
 search "sql 注入"  -> hunt-nosqli(20) hunt-sqli(20) net-sqli(20)
 search "apk 脱壳"  -> apk-redteam-pipeline(20) apk-reverse(15) cra-apk(15)
-search "wifi 破解" -> offensive-wifi(20) offensive-wifi-recon(15)
+search "wifi 握手包" -> offensive-wifi(20) offensive-wifi-recon(15)
 search "逆向"      -> 逆向总控(12) apk-redteam-pipeline(5) apk-reverse(5)
 ```
 ## 本轮：技能自动装配（不再需要你手动调用）
@@ -205,7 +205,7 @@ search "逆向"      -> 逆向总控(12) apk-redteam-pipeline(5) apk-reverse(5)
 | --- | --- | --- |
 | sql 注入 盲注 | hunt-sqli | 12430 字 |
 | apk 脱壳 frida hook | apk-redteam-pipeline | 12392 字 |
-| wifi 握手包 破解 | offensive-wifi | 12401 字 |
+| wifi 握手包 | offensive-wifi | 12401 字 |
 | kerberos 域渗透 提权 | competition-kerberos-delegation | 12542 字 |
 | 前端 js 加密参数 逆向 | hello-js-reverse-skill | 12413 字 |
 
@@ -272,10 +272,10 @@ search "逆向"      -> 逆向总控(12) apk-redteam-pipeline(5) apk-reverse(5)
 | 信息收集 | 信息收集、子域、指纹、测绘、端口、OSINT | 侦察链全工具 |
 | 移动端 | APK、安卓、iOS、小程序、Frida、抓包 | APK 流水线 + 审计 + 脱壳 |
 | 云 / 容器 | S3、桶、K8s、Docker、IAM、AK/SK | 云配置 + 容器逃逸 + 供应链 |
-| 免杀 / C2 | 免杀、EDR、Shellcode、Loader、持久化 | 规避 + C2 + shellcode |
+| 对抗规避 / C2 | EDR 对抗研究、Shellcode、Loader、持久化 | 规避 + C2 + shellcode |
 | 无线 | WiFi、握手包、蓝牙、RFID | 无线全谱 |
 | 报告 | 写报告、CVSS、复盘、定级 | 报告 + 验证 + 证据 |
-| 逆向 | 逆向、脱壳、反编译、固件、破解 | 保留但不作为重点 |
+| 逆向 | 逆向、脱壳、反编译、固件 | 保留但不作为重点 |
 | CTF | CTF、靶场、解题、flag | CTF 全类 |
 
 ### 第二层 — Web 域 15 阶段编目（`app/agent/webcatalog.go`）
